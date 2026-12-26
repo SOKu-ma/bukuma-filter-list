@@ -14,12 +14,11 @@ Each app version has its own folder. `sources.txt` in the folder records which l
 ## Sources
 
 - **EasyList** — © The EasyList authors (https://easylist.to/). Used under Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0), https://creativecommons.org/licenses/by-sa/3.0/
-- **もちフィルタ・たまごフィルタ** — https://github.com/eEIi0A5L/adblock_filter. Published as CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/
 - Rules written for this app.
 
 ## Changes
 
-The source lists were converted to JSON for iOS and Android, rules that those formats cannot express were removed, and the lists above were combined with rules written for this app.
+The source lists were converted to JSON for iOS and Android, rules that those formats cannot express were removed, and rules written for this app were added.
 
 ## License
 

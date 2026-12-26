@@ -1,5 +1,3 @@
-easylist mochi tamago own
-規則 64554
+easylist own ownjp
+規則 63155
 easylist: 25 Dec 2026 04:21 UTC
-mochi: 13 Aug 2024 00:00 JST
-tamago: 22 Jun 2024 00:00 JST
